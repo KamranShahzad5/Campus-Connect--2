@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Elite Study Center</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- Your CSS -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <nav>
+      <img src="eduford_img/logo.png" class="logo" alt="Logo" />
+
+      <i class="fa-solid fa-bars" id="openMenu"></i>
+      <i class="fa-solid fa-rectangle-xmark" id="closeMenu"></i>
+
+      <ul id="navlinks">
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Courses</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="content">
+      <h1>Campus Connect</h1>
+      <p>Your trusted online education platform.<br />
+        Learn anytime, anywhere, with expert guidance and modern resources.
+      </p>
+      <a href="#">Visit us</a>
+    </div>
+  </div>
+
+  <!-- JavaScript -->
+  <script>
+    const openBtn = document.getElementById("openMenu");
+    const closeBtn = document.getElementById("closeMenu");
+    const navLinks = document.getElementById("navlinks");
+
+    openBtn.onclick = () => {
+      navLinks.classList.add("show");
+      openBtn.style.display = "none";
+      closeBtn.style.display = "block";
+    };
+
+    closeBtn.onclick = () => {
+      navLinks.classList.remove("show");
+      openBtn.style.display = "block";
+      closeBtn.style.display = "none";
+    };
+  </script>
+  <section class="course">
+    <h1>Courses We Offer</h1>
+<p>
+  Explore a wide range of skill-building courses designed to help you grow in technology and beyond.  
+  Whether you’re starting from scratch or upgrading your expertise, our programs blend practical knowledge with real-world projects.  
+  Choose your path and start learning today.
+</p>
+    <div class="row">
+  <div class="column">
+    <h1>Web Development</h1>
+    <p>Master the core skills of creating beautiful, responsive, and functional websites using HTML, CSS, and JavaScript.<br>
+    Learn how to design layouts, implement animations, and make your site mobile-friendly while following industry best practices.</p>
+  </div>
+
+  <div class="column">
+    <h1>Python Course</h1>
+    <p>Gain strong programming skills with Python by working on real projects and solving coding challenges.<br>
+    Understand object-oriented concepts, file handling, and how to connect your applications with APIs for real-world functionality.</p>
+  </div>
+
+  <div class="column">
+    <h1>Data Science</h1>
+    <p>Unlock the power of data through hands-on experience in data visualization, analytics, and predictive modeling.<br>
+    Learn how to work with real datasets, identify patterns, and make data-driven decisions using powerful tools and libraries.</p>
+  </div>
+</div>
+</section>
+
+<section class="Campus">
+  <h1>Our Global Campus</h1>
+  <p></p>
+  <div class="row">
+    <div class="cams">
+      <img src="eduford_img/london.png">
+       <div class="layer">
+        <h1>London</h1>
+      
+      </div>
+    </div>
+    <div class="cams">
+      <img src="eduford_img/washington.png">
+       <div class="layer">
+        <h1>Lahore</h1>
+      
+      </div>
+    </div>
+    <div class="cams">
+      <img src="eduford_img/newyork.png">
+       <div class="layer">
+        <h1>NewYork</h1>
+      
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<section class="facility">
+  <h1>Our Facilities</h1>
+  <div class="row">
+    <div class="facs">
+      <img src="eduford_img/library.png">
+      <h3>World-Class Library</h3>
+      <p>
+        Our library offers a vast collection of books, journals, and digital resources to support
+        learning and research. With a quiet and comfortable environment, students can focus on
+        expanding their knowledge.
+      </p>
+    </div>
+    <div class="facs">
+      <img src="eduford_img/basketball.png">
+      <h3>Modern Basketball Court</h3>
+      <p>
+        We have a state-of-the-art basketball court that encourages students to stay active and
+        develop teamwork skills. Regular training sessions and friendly matches are organized to
+        promote sportsmanship.
+      </p>
+    </div>
+    <div class="facs">
+      <img src="eduford_img/cafeteria.png">
+      <h3>Premium Cafeteria</h3>
+      <p>
+        Our spacious cafeteria serves a variety of healthy and delicious meals. From local
+        delicacies to international cuisines, we ensure students enjoy fresh food in a friendly
+        atmosphere.
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="footer">
+  <h1>About Us</h1>
+  <p>
+    We are committed to providing world-class education that empowers students to achieve
+    their goals. Our dedicated faculty, modern facilities, and innovative learning environment
+    ensure that every student receives the best possible academic and personal development
+    experience. Together, we build a future of knowledge, creativity, and success.
+  </p>
+  <div class="icons">
+  <i class="fa-brands fa-facebook"></i>
+  <i class="fa-brands fa-square-instagram"></i>
+  <i class="fa-brands fa-square-x-twitter"></i>
+  </div>
+</section>
+
+
+  
+</body>
+</html>

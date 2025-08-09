@@ -1,0 +1,279 @@
+/* Reset */
+* {
+  padding: 0;
+  margin: 0;
+  font-family: "Figtree", sans-serif;
+  box-sizing: border-box;
+}
+
+html, body {
+  width: 100%;
+  height: 100%;
+  overflow-x: hidden; /* KEY FIX */
+}
+
+.container {
+  width: 100%;
+  min-height: 100vh;
+  background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)),
+    url("eduford_img/background.jpg");
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  position: relative;
+}
+
+nav {
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  z-index: 10;
+}
+
+.logo {
+  width: 130px;
+}
+
+/* Navigation links */
+#navlinks {
+  display: flex;
+  gap: 30px;
+}
+
+#navlinks li {
+  list-style: none;
+  position: relative;
+}
+
+#navlinks li a {
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  padding: 8px 12px;
+  display: inline-block;
+}
+
+#navlinks li::after {
+  content: '';
+  height: 3px;
+  width: 0%;
+  position: absolute;
+  background: #f44336;
+  left: 0;
+  bottom: -5px;
+  transition: 0.5s;
+}
+
+#navlinks li:hover::after {
+  width: 100%;
+}
+
+/* Content section */
+.content {
+  width: 100%;
+  padding: 0 20px;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: beige;
+}
+
+.content h1 {
+  font-size: 60px;
+}
+
+.content p {
+  padding: 13px;
+  font-size: 20px;
+}
+
+.content a {
+  border: 1px solid white;
+  text-decoration: none;
+  color: beige;
+  padding: 10px 35px;
+  background: transparent;
+  transition: 0.5s;
+  display: inline-block;
+}
+
+.content a:hover {
+  background-color: #f44336;
+}
+
+/* Menu icons - hidden by default */
+#openMenu,
+#closeMenu {
+  display: none;
+}
+
+/* Responsive Styles */
+@media (max-width: 700px) {
+
+  #openMenu,
+  #closeMenu {
+    display: block;
+    color: white;
+    font-size: 26px;
+    position: absolute;
+    top: 25px;
+    right: 25px;
+    z-index: 9999;
+    cursor: pointer;
+  }
+
+  #closeMenu {
+    display: none;
+  }
+
+  #navlinks {
+    flex-direction: column;
+    position: fixed;
+    background: #f44336;
+    height: 100vh;
+    width: 250px;
+    top: 0;
+    right: -100%;
+    padding: 60px 20px;
+    gap: 20px;
+    transition: right 0.3s ease-in-out;
+    z-index: 998;
+  }
+
+  #navlinks.show {
+    right: 0;
+  }
+}
+
+.course{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 100px;
+
+}
+
+h1{
+    font-size: 34px;
+    font-weight: 500;
+}
+
+p{
+    font-size: 16px;
+    font-weight: 250;
+    padding: 10px;
+    color: #777;
+}
+
+.row{
+    margin-top: 5%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.column{
+    flex-basis: 31%;
+    box-sizing: border-box;
+    border-radius: 10px;
+    padding: 0px 10px;
+    margin-bottom: 5%;
+    background: #fff3f3;
+}  
+.column:hover{
+    box-shadow: 0px 0px 15px 0px rgba(0,0,0,0.4);
+}
+@media (max-width:700px) {
+    .row{
+        flex-direction: column;
+    }
+    
+}
+
+.Campus{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+}
+.cams{
+    flex-basis: 30%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.cams img{
+    width: 100%;
+    display: block;
+}
+
+.cams {
+  position: relative; 
+}
+
+.layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: transparent;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: white; 
+  transition: 0.4s;
+}
+.layer:hover{
+    background: rgba(226, 0, 0, 0.7);
+}
+.layer h1{
+    width: 100%;
+    color: white;
+    font-weight: bolder;
+}
+
+.facility{
+    width: 80%;
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+}
+.facs{
+     flex-basis: 30%;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    position: relative;
+    overflow: hidden;
+
+}
+
+.facs img{
+    width: 100%;
+    display: block;
+}
+
+.footer{
+    width: 100%;
+    margin: auto;
+    text-align: center;
+    padding-top: 40px;
+    background: #f2e4e4;
+
+}
+
+.icons {
+
+    margin: 0px 13px;
+    padding: 18px 0px;
+    color: #f44336;
+    font-size: 20px;
+}
+
